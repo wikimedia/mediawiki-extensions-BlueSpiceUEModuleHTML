@@ -1,0 +1,17 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"bs-uemodulehtml-extension-description": "HTML وچ برآمد ݙیندی ہے",
+	"bs-uemodulehtml-pref-DefaultTemplate": "معیاری سانچہ",
+	"bs-uemodulehtml-pref-SuppressNS": "HTML وچ ناں تھاں اڳیتر لکاؤ",
+	"bs-uemodulehtml-pref-Backend": "پس منظر",
+	"bs-uemodulehtml-widgetlink-single-text": "HTML اکیلا صفحہ (محفوظ تھیا)",
+	"bs-uemodulehtml-widgetlink-single-title": "ایں صفحے کوں اوندے وسائل نال محفوظے وانگوں HTML برآمد کرو",
+	"bs-uemodulehtml-overview-title": "HTML دستاویز (محفوظ تھئی)",
+	"bs-uemodulehtml-overview-description": "صفحے (خاص صفحے تے مواد صفحے) HTML وچ برآمد کریندی ہے۔",
+	"bs-uemodulehtml-pref-suppressns-help": "صفحے دا ناں تھاں HTML عنوان توں چھوڑیا ویندے۔",
+	"bs-uemodulehtml-export-dialog-label-module-name": "HTML اکیلا صفحہ (محفوظ تھیا)"
+}
